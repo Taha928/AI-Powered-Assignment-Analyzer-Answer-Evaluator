@@ -1,2 +1,2 @@
-# AI-Powered-Assignment-Analyzer-Answer-Evaluator
+# AI-Assignment-Evaluator
 new repo
